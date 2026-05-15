@@ -1,6 +1,6 @@
 {
   "name": "claude-skill-tracker",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Zero-dependency CLI to track Claude Code skill usage and identify stale skills for cleanup — beautiful terminal reports with smart usage insights",
   "license": "MIT",
   "author": "kevinwang04",
